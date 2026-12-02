@@ -37,9 +37,6 @@ dependencies {
     api "org.bytedeco:javacpp:$javacppVersion"
     implementation "org.bytedeco:javacpp:$javacppVersion:$javacppPlatform"
 	
-	api "org.bytedeco:systems:$javacppPresetVersion"
-	runtimeOnly "org.bytedeco:systems:$javacppPresetVersion:$javacppPlatform"
-	
 	zip "masterav10:libcorrect:${libcorrectVersion}@zip"
 }
 

@@ -43,7 +43,7 @@ public class libcorrect implements InfoMapper, LoadEnabled
     @Override
     public void map(InfoMap infoMap)
     {   
-        infoMap.put(new Info("correct_convolutional")
+        infoMap.put(new Info("correct_convolutional", "correct_conv")
                 .skip());
     }
 
