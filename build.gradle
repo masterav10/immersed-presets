@@ -28,10 +28,13 @@ subprojects {
 	}
 	
 	dependencies {
+		testImplementation(platform('org.junit:junit-bom:5.10.5'))
+		testImplementation('org.junit.jupiter:junit-jupiter')
+		testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+	
 		// gradle 7.6.4 seems to be having problems here
 		// api platform("org.springframework.boot:spring-boot-dependencies:2.5.0")	
 		testFixturesApi 'org.springframework:spring-core:5.3.7'
-		testFixturesApi 'org.junit.jupiter:junit-jupiter:5.7.2'
 		testFixturesApi 'org.assertj:assertj-core:3.19.0'
 		testFixturesApi 'org.mockito:mockito-core:3.9.0'
 		testFixturesApi 'org.slf4j:slf4j-api:1.7.30'
